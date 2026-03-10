@@ -1,0 +1,5 @@
+https://entra.microsoft.com/?ad=in-text-link#view/Microsoft_AAD_IAM/TenantOverview.ReactView
+
+
+Change execution policy: Get-ExecutionPolicy,  Set-ExecutionPolicy RemoteSigned,  Get-ExecutionPolicy
+command: npm start

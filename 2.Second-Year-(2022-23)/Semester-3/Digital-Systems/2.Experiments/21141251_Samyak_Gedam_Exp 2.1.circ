@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="2.7.1" version="1.0">
+This file is intended to be loaded by Logisim (http://www.cburch.com/logisim/).
+<lib desc="#Wiring" name="0"/>
+  <lib desc="#Gates" name="1">
+    <tool name="AND Gate">
+      <a name="inputs" val="2"/>
+    </tool>
+    <tool name="OR Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="3"/>
+    </tool>
+  </lib>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#Memory" name="4">
+    <tool name="ROM">
+      <a name="contents">addr/data: 8 8
+0
+</a>
+    </tool>
+  </lib>
+  <lib desc="#I/O" name="5"/>
+  <lib desc="#Base" name="6">
+    <tool name="Text Tool">
+      <a name="text" val=""/>
+      <a name="font" val="SansSerif plain 12"/>
+      <a name="halign" val="center"/>
+      <a name="valign" val="base"/>
+    </tool>
+  </lib>
+  <main name="Theorems of Boolean Algebra"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool lib="6" map="Button2" name="Menu Tool"/>
+    <tool lib="6" map="Button3" name="Menu Tool"/>
+    <tool lib="6" map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool lib="6" name="Poke Tool"/>
+    <tool lib="6" name="Edit Tool"/>
+    <tool lib="6" name="Text Tool">
+      <a name="text" val=""/>
+      <a name="font" val="SansSerif plain 12"/>
+      <a name="halign" val="center"/>
+      <a name="valign" val="base"/>
+    </tool>
+    <sep/>
+    <tool lib="0" name="Pin">
+      <a name="tristate" val="false"/>
+    </tool>
+    <tool lib="0" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="labelloc" val="east"/>
+    </tool>
+    <tool lib="1" name="NOT Gate"/>
+    <tool lib="1" name="AND Gate"/>
+    <tool lib="1" name="OR Gate"/>
+  </toolbar>
+  <circuit name="Theorems of Boolean Algebra">
+    <a name="circuit" val="Theorems of Boolean Algebra"/>
+    <a name="clabel" val=""/>
+    <a name="clabelup" val="east"/>
+    <a name="clabelfont" val="SansSerif plain 12"/>
+    <wire from="(620,520)" to="(740,520)"/>
+    <wire from="(170,440)" to="(230,440)"/>
+    <wire from="(190,340)" to="(250,340)"/>
+    <wire from="(580,410)" to="(580,480)"/>
+    <wire from="(110,350)" to="(160,350)"/>
+    <wire from="(660,160)" to="(660,330)"/>
+    <wire from="(480,820)" to="(510,820)"/>
+    <wire from="(40,680)" to="(40,720)"/>
+    <wire from="(150,260)" to="(170,260)"/>
+    <wire from="(580,290)" to="(580,410)"/>
+    <wire from="(70,210)" to="(150,210)"/>
+    <wire from="(250,290)" to="(250,340)"/>
+    <wire from="(660,330)" to="(660,450)"/>
+    <wire from="(380,800)" to="(460,800)"/>
+    <wire from="(380,720)" to="(460,720)"/>
+    <wire from="(750,210)" to="(830,210)"/>
+    <wire from="(80,680)" to="(80,740)"/>
+    <wire from="(30,190)" to="(30,260)"/>
+    <wire from="(30,430)" to="(30,500)"/>
+    <wire from="(40,720)" to="(40,800)"/>
+    <wire from="(30,430)" to="(140,430)"/>
+    <wire from="(710,290)" to="(750,290)"/>
+    <wire from="(830,280)" to="(830,310)"/>
+    <wire from="(420,740)" to="(420,820)"/>
+    <wire from="(230,440)" to="(230,460)"/>
+    <wire from="(330,270)" to="(370,270)"/>
+    <wire from="(230,480)" to="(230,510)"/>
+    <wire from="(30,160)" to="(30,190)"/>
+    <wire from="(150,820)" to="(180,820)"/>
+    <wire from="(230,460)" to="(260,460)"/>
+    <wire from="(200,510)" to="(230,510)"/>
+    <wire from="(70,330)" to="(160,330)"/>
+    <wire from="(30,260)" to="(30,430)"/>
+    <wire from="(540,810)" to="(570,810)"/>
+    <wire from="(620,230)" to="(620,520)"/>
+    <wire from="(490,730)" to="(510,730)"/>
+    <wire from="(800,310)" to="(830,310)"/>
+    <wire from="(70,160)" to="(70,210)"/>
+    <wire from="(200,270)" to="(280,270)"/>
+    <wire from="(580,410)" to="(710,410)"/>
+    <wire from="(890,450)" to="(960,450)"/>
+    <wire from="(760,430)" to="(840,430)"/>
+    <wire from="(110,280)" to="(170,280)"/>
+    <wire from="(110,520)" to="(170,520)"/>
+    <wire from="(110,280)" to="(110,350)"/>
+    <wire from="(30,190)" to="(150,190)"/>
+    <wire from="(80,820)" to="(130,820)"/>
+    <wire from="(80,740)" to="(130,740)"/>
+    <wire from="(830,210)" to="(830,240)"/>
+    <wire from="(800,470)" to="(840,470)"/>
+    <wire from="(580,480)" to="(680,480)"/>
+    <wire from="(580,160)" to="(580,190)"/>
+    <wire from="(830,240)" to="(850,240)"/>
+    <wire from="(830,280)" to="(850,280)"/>
+    <wire from="(250,250)" to="(280,250)"/>
+    <wire from="(250,290)" to="(280,290)"/>
+    <wire from="(210,810)" to="(240,810)"/>
+    <wire from="(480,800)" to="(510,800)"/>
+    <wire from="(30,260)" to="(120,260)"/>
+    <wire from="(530,730)" to="(560,730)"/>
+    <wire from="(110,350)" to="(110,520)"/>
+    <wire from="(580,190)" to="(580,290)"/>
+    <wire from="(660,330)" to="(750,330)"/>
+    <wire from="(380,680)" to="(380,720)"/>
+    <wire from="(160,730)" to="(180,730)"/>
+    <wire from="(160,500)" to="(170,500)"/>
+    <wire from="(110,160)" to="(110,280)"/>
+    <wire from="(420,680)" to="(420,740)"/>
+    <wire from="(290,470)" to="(350,470)"/>
+    <wire from="(580,190)" to="(700,190)"/>
+    <wire from="(660,450)" to="(710,450)"/>
+    <wire from="(620,160)" to="(620,230)"/>
+    <wire from="(80,740)" to="(80,820)"/>
+    <wire from="(800,470)" to="(800,500)"/>
+    <wire from="(580,290)" to="(680,290)"/>
+    <wire from="(900,260)" to="(940,260)"/>
+    <wire from="(380,720)" to="(380,800)"/>
+    <wire from="(30,500)" to="(130,500)"/>
+    <wire from="(420,740)" to="(460,740)"/>
+    <wire from="(420,820)" to="(460,820)"/>
+    <wire from="(150,800)" to="(180,800)"/>
+    <wire from="(230,480)" to="(260,480)"/>
+    <wire from="(200,730)" to="(230,730)"/>
+    <wire from="(40,720)" to="(130,720)"/>
+    <wire from="(40,800)" to="(130,800)"/>
+    <wire from="(710,480)" to="(740,480)"/>
+    <wire from="(250,200)" to="(250,250)"/>
+    <wire from="(180,200)" to="(250,200)"/>
+    <wire from="(70,210)" to="(70,330)"/>
+    <wire from="(70,330)" to="(70,450)"/>
+    <wire from="(620,230)" to="(700,230)"/>
+    <wire from="(790,500)" to="(800,500)"/>
+    <wire from="(70,450)" to="(140,450)"/>
+    <comp lib="6" loc="(715,23)" name="Text">
+      <a name="text" val="21141251"/>
+      <a name="font" val="SansSerif bold 14"/>
+    </comp>
+    <comp lib="1" loc="(710,480)" name="NOT Gate"/>
+    <comp lib="1" loc="(480,800)" name="NOT Gate">
+      <a name="size" val="20"/>
+    </comp>
+    <comp lib="1" loc="(790,500)" name="OR Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="1" loc="(290,470)" name="OR Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="6" loc="(572,779)" name="Text">
+      <a name="text" val="_"/>
+    </comp>
+    <comp lib="6" loc="(145,556)" name="Text">
+      <a name="text" val="fig 2.9"/>
+    </comp>
+    <comp lib="1" loc="(200,730)" name="NOT Gate">
+      <a name="size" val="20"/>
+    </comp>
+    <comp lib="1" loc="(490,730)" name="AND Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="6" loc="(934,415)" name="Text">
+      <a name="text" val="_"/>
+    </comp>
+    <comp lib="6" loc="(196,333)" name="Text">
+      <a name="text" val="         B.C"/>
+    </comp>
+    <comp lib="6" loc="(923,434)" name="Text">
+      <a name="text" val="(A+C)(A+B)"/>
+    </comp>
+    <comp lib="1" loc="(540,810)" name="OR Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="6" loc="(255,779)" name="Text">
+      <a name="text" val="_"/>
+    </comp>
+    <comp lib="6" loc="(88,102)" name="Text">
+      <a name="text" val="1. Consensus Theorem "/>
+      <a name="font" val="SansSerif bold 14"/>
+    </comp>
+    <comp lib="0" loc="(350,470)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="0" loc="(30,160)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="A"/>
+      <a name="labelloc" val="north"/>
+    </comp>
+    <comp lib="6" loc="(206,242)" name="Text">
+      <a name="text" val="_"/>
+    </comp>
+    <comp lib="6" loc="(354,247)" name="Text">
+      <a name="text" val="A.B + A.C +B.C"/>
+    </comp>
+    <comp lib="6" loc="(102,634)" name="Text">
+      <a name="text" val="3. Demorgan Theorem"/>
+      <a name="font" val="SansSerif bold 14"/>
+    </comp>
+    <comp lib="6" loc="(586,779)" name="Text">
+      <a name="text" val="_"/>
+    </comp>
+    <comp lib="1" loc="(210,810)" name="AND Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="6" loc="(185,476)" name="Text">
+      <a name="text" val="_"/>
+    </comp>
+    <comp lib="1" loc="(150,820)" name="NOT Gate">
+      <a name="size" val="20"/>
+    </comp>
+    <comp lib="6" loc="(243,698)" name="Text">
+      <a name="text" val="___"/>
+    </comp>
+    <comp lib="0" loc="(960,450)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="0" loc="(620,160)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="B"/>
+      <a name="labelloc" val="north"/>
+    </comp>
+    <comp lib="1" loc="(180,200)" name="AND Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="1" loc="(190,340)" name="AND Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="6" loc="(212,257)" name="Text">
+      <a name="text" val="A.C"/>
+    </comp>
+    <comp lib="0" loc="(560,730)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="A.B"/>
+      <a name="labelloc" val="north"/>
+    </comp>
+    <comp lib="6" loc="(185,427)" name="Text">
+      <a name="text" val="A.B"/>
+    </comp>
+    <comp lib="6" loc="(111,867)" name="Text">
+      <a name="text" val="fig 2.11"/>
+    </comp>
+    <comp lib="1" loc="(160,730)" name="OR Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="1" loc="(170,440)" name="AND Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="6" loc="(569,700)" name="Text">
+      <a name="text" val="__"/>
+    </comp>
+    <comp lib="1" loc="(760,430)" name="OR Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="1" loc="(800,310)" name="AND Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="6" loc="(244,779)" name="Text">
+      <a name="text" val="_"/>
+    </comp>
+    <comp lib="1" loc="(200,270)" name="AND Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="1" loc="(330,270)" name="OR Gate">
+      <a name="inputs" val="3"/>
+    </comp>
+    <comp lib="6" loc="(320,459)" name="Text">
+      <a name="text" val="A.B + A.C"/>
+    </comp>
+    <comp lib="6" loc="(795,510)" name="Text">
+      <a name="text" val="_"/>
+    </comp>
+    <comp lib="1" loc="(150,800)" name="NOT Gate">
+      <a name="size" val="20"/>
+    </comp>
+    <comp lib="0" loc="(570,810)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="A+B"/>
+      <a name="labelloc" val="north"/>
+    </comp>
+    <comp lib="0" loc="(110,160)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="C"/>
+      <a name="labelloc" val="north"/>
+    </comp>
+    <comp lib="6" loc="(51,17)" name="Text">
+      <a name="text" val="   "/>
+    </comp>
+    <comp lib="0" loc="(420,680)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="B"/>
+      <a name="labelloc" val="north"/>
+    </comp>
+    <comp lib="1" loc="(530,730)" name="NOT Gate">
+      <a name="size" val="20"/>
+    </comp>
+    <comp lib="1" loc="(150,260)" name="NOT Gate"/>
+    <comp lib="0" loc="(940,260)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="1" loc="(200,510)" name="AND Gate">
+      <a name="size" val="30"/>
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="6" loc="(929,228)" name="Text">
+      <a name="text" val="_"/>
+    </comp>
+    <comp lib="6" loc="(61,41)" name="Text">
+      <a name="text" val="Theorems "/>
+      <a name="font" val="SansSerif bold 20"/>
+    </comp>
+    <comp lib="6" loc="(814,341)" name="Text">
+      <a name="text" val="AC"/>
+    </comp>
+    <comp lib="1" loc="(900,260)" name="OR Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="1" loc="(750,210)" name="AND Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="1" loc="(890,450)" name="AND Gate">
+      <a name="inputs" val="2"/>
+    </comp>
+    <comp lib="6" loc="(467,864)" name="Text">
+      <a name="text" val="fig 2.12"/>
+    </comp>
+    <comp lib="0" loc="(80,680)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="B"/>
+      <a name="labelloc" val="north"/>
+    </comp>
+    <comp lib="0" loc="(370,270)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="labelloc" val="east"/>
+    </comp>
+    <comp lib="1" loc="(710,290)" name="NOT Gate"/>
+    <comp lib="6" loc="(726,112)" name="Text">
+      <a name="text" val="2. Transportation Theorem"/>
+      <a name="font" val="SansSerif bold 14"/>
+    </comp>
+    <comp lib="0" loc="(230,730)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="A+B"/>
+      <a name="labelloc" val="north"/>
+    </comp>
+    <comp lib="6" loc="(810,324)" name="Text">
+      <a name="text" val="_"/>
+    </comp>
+    <comp lib="0" loc="(240,810)" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+      <a name="label" val="A.B"/>
+      <a name="labelloc" val="north"/>
+    </comp>
+    <comp lib="6" loc="(331,442)" name="Text">
+      <a name="text" val="_"/>
+    </comp>
+    <comp lib="6" loc="(801,527)" name="Text">
+      <a name="text" val="A+B"/>
+    </comp>
+    <comp lib="0" loc="(40,680)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="A"/>
+      <a name="labelloc" val="north"/>
+    </comp>
+    <comp lib="6" loc="(218,262)" name="Text"/>
+    <comp lib="0" loc="(380,680)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="A"/>
+      <a name="labelloc" val="north"/>
+    </comp>
+    <comp lib="6" loc="(921,246)" name="Text">
+      <a name="text" val="AB+AC"/>
+    </comp>
+    <comp lib="0" loc="(660,160)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="C"/>
+      <a name="labelloc" val="north"/>
+    </comp>
+    <comp lib="6" loc="(183,491)" name="Text">
+      <a name="text" val="     A.C"/>
+    </comp>
+    <comp lib="6" loc="(350,232)" name="Text">
+      <a name="text" val="_"/>
+    </comp>
+    <comp lib="6" loc="(193,187)" name="Text">
+      <a name="text" val="A.B"/>
+    </comp>
+    <comp lib="0" loc="(70,160)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="B"/>
+      <a name="labelloc" val="north"/>
+    </comp>
+    <comp lib="0" loc="(580,160)" name="Pin">
+      <a name="facing" val="south"/>
+      <a name="tristate" val="false"/>
+      <a name="label" val="A"/>
+      <a name="labelloc" val="north"/>
+    </comp>
+    <comp lib="6" loc="(713,549)" name="Text">
+      <a name="text" val="fig 2.10"/>
+    </comp>
+    <comp lib="1" loc="(480,820)" name="NOT Gate">
+      <a name="size" val="20"/>
+    </comp>
+    <comp lib="6" loc="(791,422)" name="Text">
+      <a name="text" val="A+C"/>
+    </comp>
+    <comp lib="1" loc="(160,500)" name="NOT Gate"/>
+    <comp lib="6" loc="(772,197)" name="Text">
+      <a name="text" val="A.B"/>
+    </comp>
+  </circuit>
+</project>

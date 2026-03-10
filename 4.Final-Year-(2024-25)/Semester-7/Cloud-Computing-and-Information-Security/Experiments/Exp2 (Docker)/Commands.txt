@@ -1,0 +1,9 @@
+Download Docker
+Docker Username samyak05
+password: usual password
+
+
+How TO CREATE A DOCKER CONTAINER FOR DOCKER FILE
+
+docker buildx build -t "image_name"
+docker run -it "image_name"
