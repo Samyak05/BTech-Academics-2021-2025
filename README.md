@@ -4,9 +4,9 @@
 ![Duration](https://img.shields.io/badge/Duration-2021--2025-orange)
 ![Repository](https://img.shields.io/badge/Type-Academic%20Archive-purple)
 
-This repository contains my complete academic materials from my **Bachelor of Technology (B.Tech) in Information Technology**.
+This repository contains my complete academic materials from my **Bachelor of Technology (B.Tech) in Information Technology** from **Government College of Engineering Karad (GCEK)**. 
 
-It serves as a **structured archive of my coursework, study materials, lab work, projects, and question papers** organized year-wise and semester-wise.
+It serves as a **structured archive of my coursework, study materials, lab work, projects, and question papers** organized year-wise and semester-wise for easy navigation.
 
 ---
 
@@ -18,6 +18,16 @@ It serves as a **structured archive of my coursework, study materials, lab work,
 | 2022 – 2023 | Second Year    |
 | 2023 – 2024 | Third Year     |
 | 2024 – 2025 | Final Year     |
+
+---
+
+# 📖 Contents of the Repository
+
+* 📚 Lecture Notes  
+* 🧪 Laboratory Experiments  
+* 💻 Programming Assignments  
+* 📊 Mini Projects  
+* 📄 Reports & Presentations
 
 ---
 
@@ -87,20 +97,7 @@ BTech-Academics-2021-2025
     ├── Semester-7
     └── Semester-8
 ```
-
----
-
-# 📖 Contents
-
-This repository includes:
-
-* 📘 Lecture Notes
-* 📑 Question Papers
-* 🧪 Lab Work
-* 📝 Assignments
-* 📚 Study Material
-* 🎓 Academic Results
-* 📄 Curriculum and Syllabus
+Each folder is further organized Subject-wise.
 
 ---
 
