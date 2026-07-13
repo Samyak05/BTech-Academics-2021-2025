@@ -4,13 +4,25 @@
 ![Duration](https://img.shields.io/badge/Duration-2021--2025-orange)
 ![Repository](https://img.shields.io/badge/Type-Academic%20Archive-purple)
 
-This repository contains my complete academic materials from my **Bachelor of Technology (B.Tech) in Information Technology** from **Government College of Engineering Karad (GCEK)**. 
+This repository contains the academic materials from my **Bachelor of Technology (B.Tech) in Information Technology** at **Government College of Engineering, Karad (GCEK).**
 
 It serves as a **structured archive of my coursework, study materials, lab work, projects, and question papers** organized year-wise and semester-wise for easy navigation.
 
 ---
 
-# 📚 Academic Timeline
+## 📊 Repository Overview
+
+- 🎓 Degree: B.Tech (Information Technology)
+- 🏫 Institute: Government College of Engineering, Karad
+- 📅 Duration: 2021–2025
+- 📚 Semesters: 8
+- 📖 Subjects: 50+
+- 🧪 Labs: Multiple
+- 💻 Projects: Included
+
+---
+
+## 📚 Academic Timeline
 
 | Year        | Academic Level |
 | ----------- | -------------- |
@@ -21,19 +33,20 @@ It serves as a **structured archive of my coursework, study materials, lab work,
 
 ---
 
-# 📖 Contents of the Repository
+## 📦 Repository Contents
 
 * 📚 Lecture Notes  
 * 🧪 Laboratory Experiments  
 * 💻 Programming Assignments  
 * 📊 Mini Projects  
 * 📄 Reports & Presentations
+* 📝 Previous Year Question Papers
 
 ---
 
-# 📚 Academic Dashboard
+## 📚 Academic Dashboard
 
-## 🧑‍🎓 First Year (2021–22)
+### 🧑‍🎓 First Year (2021–22)
 
 | Semester                                                 | Contents                                            |
 | -------------------------------------------------------- | --------------------------------------------------- |
@@ -60,7 +73,7 @@ It serves as a **structured archive of my coursework, study materials, lab work,
 
 ---
 
-## 🚀 Final Year (2024–25)
+### 🚀 Final Year (2024–25)
 
 | Semester                                                 | Contents                                   |
 | -------------------------------------------------------- | ------------------------------------------ |
@@ -70,7 +83,7 @@ It serves as a **structured archive of my coursework, study materials, lab work,
 
 ---
 
-# 📦 Repository Structure
+## 📦 Repository Structure
 
 ```
 BTech-Academics-2021-2025
@@ -97,21 +110,21 @@ BTech-Academics-2021-2025
     ├── Semester-7
     └── Semester-8
 ```
-Each folder is further organized Subject-wise.
+Each year is divided into semester folders, and each semester is further organized subject-wise.
 
 ---
 
-# 🎯 Purpose of This Repository
+## 🎯 Purpose of This Repository
 
 This repository serves as:
 
-* A **personal academic archive**
-* A **reference for students studying similar courses**
-* Documentation of my **B.Tech learning journey**
+- 📁 A personal academic archive
+- 🎓 A reference for students studying similar courses
+- 📈 Documentation of my academic journey throughout the B.Tech program
 
 ---
 
-# ⚠️ Disclaimer
+## ⚠️ Disclaimer
 
 All materials in this repository are shared **for educational and reference purposes only**.
 
@@ -119,4 +132,16 @@ Students should use these resources responsibly and develop their own understand
 
 ---
 
+## 👨‍💻 Author
+
+**Samyak Gedam**  
+B.Tech – Information Technology  
+Government College of Engineering, Karad
+
+---
+
 ⭐ If you find this repository helpful, please consider giving it a star. Feel free to explore the materials. Happy learning!
+
+---
+
+> *Well-organized knowledge is the foundation of meaningful learning.*
