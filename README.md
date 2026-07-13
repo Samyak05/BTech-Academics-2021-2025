@@ -119,4 +119,4 @@ Students should use these resources responsibly and develop their own understand
 
 ---
 
-⭐ If you find this repository helpful, feel free to explore the materials.  
+⭐ If you find this repository helpful, please consider giving it a star. Feel free to explore the materials. Happy learning!
